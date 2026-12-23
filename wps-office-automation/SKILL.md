@@ -84,4 +84,5 @@ RPC 不可用但要核对目录页码、页脚连续性时，用 [references/doc
 - [只读 RPC 冒烟脚本](scripts/wps_rpc_smoke.py)：验证连接、打开、页数和文件哈希；默认不更新、不保存，也不退出并非由脚本启动的 WPS。
 - [目录页码核查/更新脚本](scripts/wps_rpc_toc_pages.py)：目录条目与正文同名标题的显示页码逐项比对、整体更新 TOC 域、两轮稳定、另存副本并导出 PDF 复核。
 - [无 RPC 验证参考](references/docx-verification.md)：officecli + 无头 Chrome 的页码核验与已知渲染坑。
-- [WSL 使用 Windows 字体](references/fonts.md)：fontconfig 诊断、无 sudo 安装、隔离 HOME 的字体可见性与验收。
+- [字体安装脚本](scripts/install_fonts.sh)：安装/卸载 `fonts/win_fonts.tar.xz` 压缩包内置的 7 种 Windows 字体（宋体、楷体、微软雅黑、仿宋、Times New Roman、Arial、Calibri），安装时自动解压到临时目录并校验，默认系统级安装并自检粗/斜/正常命中，支持 `--user`/`--check`/`--uninstall`/`--dry-run`。
+- [WSL / Linux 使用 Windows 字体](references/fonts.md)：内置字体说明、系统级/用户级安装、粗斜体合成机制、隔离 HOME 可见性与验收。
